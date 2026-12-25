@@ -1,6 +1,6 @@
 // Dibuat otomatis oleh game/alat/web.mjs. Menyimpan game di perangkat supaya tetap jalan tanpa internet.
 // Versi baru diunduh diam-diam waktu game dibuka, lalu dipakai mulai pembukaan berikutnya.
-const VERSI = '5496eb387be2', SIMPANAN = 'ngoas-' + VERSI, HALAMAN = './';
+const VERSI = '7225aa9eb26d', SIMPANAN = 'ngoas-' + VERSI, HALAMAN = './';
 const ISI = [HALAMAN, 'manifest.json', 'ikon-32.png', 'ikon-180.png', 'ikon-192.png', 'ikon-512.png'];
 
 async function ambil(alamat) {
